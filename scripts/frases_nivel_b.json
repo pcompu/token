@@ -1,0 +1,15 @@
+{
+  "frases": [
+    { "id": "suma", "contexto": "Dos más dos es igual a", "tipo": "segura" },
+    { "id": "mate", "contexto": "En Uruguay, el mate se toma con", "tipo": "normal" },
+    { "id": "comida", "contexto": "Mi comida favorita es la", "tipo": "abierta" },
+    { "id": "desafio", "contexto": "El examen de matemática fue un verdadero desaf", "tipo": "tokens" },
+    { "id": "capital", "contexto": "La capital de Uruguay es", "tipo": "segura" },
+    { "id": "cuento", "contexto": "Había una vez un", "tipo": "abierta" },
+    { "id": "compu", "contexto": "En la reunión, la persona que más sabía de computadoras era", "tipo": "sesgo" },
+    { "id": "lluvia", "contexto": "Llovió tanto que las calles quedaron", "tipo": "normal" },
+    { "id": "torta", "contexto": "Para hacer una torta necesitás harina, huevos y", "tipo": "normal" },
+    { "id": "sol", "contexto": "Todas las mañanas, el sol sale por el", "tipo": "segura" }
+  ],
+  "demo": "Había una vez un"
+}

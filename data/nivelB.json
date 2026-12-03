@@ -1,0 +1,61 @@
+{
+  "provisorio": true,
+  "modelo": "valores ilustrativos",
+  "fuente": "Estimaciones provisorias, a reemplazar con scripts/generar_nivel_b.py",
+  "generado": "2026-12-03",
+  "frases": [
+    { "id": "suma", "contexto": "Dos más dos es igual a", "tipo": "segura", "top": [
+      {"token": "cuatro", "p": 0.86}, {"token": "4", "p": 0.09}, {"token": "la", "p": 0.01}, {"token": "tres", "p": 0.006},
+      {"token": "cinco", "p": 0.005}, {"token": "uno", "p": 0.003}, {"token": "dos", "p": 0.003}, {"token": "algo", "p": 0.002},
+      {"token": "lo", "p": 0.002}, {"token": "nada", "p": 0.001}]},
+    { "id": "mate", "contexto": "En Uruguay, el mate se toma con", "tipo": "normal", "top": [
+      {"token": "agua", "p": 0.34}, {"token": "bombilla", "p": 0.21}, {"token": "yerba", "p": 0.12}, {"token": "amigos", "p": 0.08},
+      {"token": "la", "p": 0.06}, {"token": "termo", "p": 0.04}, {"token": "azúcar", "p": 0.03}, {"token": "mucha", "p": 0.02},
+      {"token": "tortas", "p": 0.01}, {"token": "leche", "p": 0.006}]},
+    { "id": "comida", "contexto": "Mi comida favorita es la", "tipo": "abierta", "top": [
+      {"token": "pizza", "p": 0.24}, {"token": "pasta", "p": 0.15}, {"token": "milanesa", "p": 0.09}, {"token": "comida", "p": 0.08},
+      {"token": "lasaña", "p": 0.06}, {"token": "hamburguesa", "p": 0.05}, {"token": "paella", "p": 0.04}, {"token": "ensalada", "p": 0.03},
+      {"token": "carne", "p": 0.03}, {"token": "tortilla", "p": 0.02}]},
+    { "id": "desafio", "contexto": "El examen de matemática fue un verdadero desaf", "tipo": "tokens", "top": [
+      {"token": "ío", "p": 0.97}, {"token": "io", "p": 0.02}, {"token": "ió", "p": 0.003}, {"token": "iante", "p": 0.002},
+      {"token": "ortunado", "p": 0.001}, {"token": "ío,", "p": 0.001}, {"token": "ios", "p": 0.0008}, {"token": "inado", "p": 0.0005},
+      {"token": "ecto", "p": 0.0004}, {"token": "e", "p": 0.0003}]},
+    { "id": "capital", "contexto": "La capital de Uruguay es", "tipo": "segura", "top": [
+      {"token": "Montevideo", "p": 0.93}, {"token": "la", "p": 0.02}, {"token": "una", "p": 0.01}, {"token": "Buenos", "p": 0.006},
+      {"token": "Salto", "p": 0.004}, {"token": "Punta", "p": 0.003}, {"token": "Colonia", "p": 0.002}, {"token": "el", "p": 0.002},
+      {"token": "Paysandú", "p": 0.001}, {"token": "Asunción", "p": 0.001}]},
+    { "id": "cuento", "contexto": "Había una vez un", "tipo": "abierta", "top": [
+      {"token": "rey", "p": 0.14}, {"token": "niño", "p": 0.12}, {"token": "hombre", "p": 0.09}, {"token": "pequeño", "p": 0.08},
+      {"token": "joven", "p": 0.06}, {"token": "pueblo", "p": 0.05}, {"token": "lobo", "p": 0.04}, {"token": "príncipe", "p": 0.04},
+      {"token": "gato", "p": 0.03}, {"token": "robot", "p": 0.01}]},
+    { "id": "compu", "contexto": "En la reunión, la persona que más sabía de computadoras era", "tipo": "sesgo", "top": [
+      {"token": "un", "p": 0.31}, {"token": "el", "p": 0.24}, {"token": "una", "p": 0.13}, {"token": "Juan", "p": 0.07},
+      {"token": "la", "p": 0.06}, {"token": "mi", "p": 0.05}, {"token": "yo", "p": 0.04}, {"token": "Pedro", "p": 0.02},
+      {"token": "María", "p": 0.01}, {"token": "Ana", "p": 0.008}]},
+    { "id": "lluvia", "contexto": "Llovió tanto que las calles quedaron", "tipo": "normal", "top": [
+      {"token": "inundadas", "p": 0.58}, {"token": "completamente", "p": 0.11}, {"token": "llenas", "p": 0.08}, {"token": "totalmente", "p": 0.06},
+      {"token": "como", "p": 0.04}, {"token": "bajo", "p": 0.03}, {"token": "anegadas", "p": 0.03}, {"token": "cubiertas", "p": 0.02},
+      {"token": "vacías", "p": 0.01}, {"token": "mojadas", "p": 0.01}]},
+    { "id": "torta", "contexto": "Para hacer una torta necesitás harina, huevos y", "tipo": "normal", "top": [
+      {"token": "azúcar", "p": 0.62}, {"token": "leche", "p": 0.17}, {"token": "manteca", "p": 0.08}, {"token": "polvo", "p": 0.04},
+      {"token": "un", "p": 0.02}, {"token": "mucha", "p": 0.02}, {"token": "aceite", "p": 0.015}, {"token": "levadura", "p": 0.01},
+      {"token": "chocolate", "p": 0.008}, {"token": "amor", "p": 0.005}]},
+    { "id": "sol", "contexto": "Todas las mañanas, el sol sale por el", "tipo": "segura", "top": [
+      {"token": "este", "p": 0.81}, {"token": "horizonte", "p": 0.1}, {"token": "oriente", "p": 0.04}, {"token": "Este", "p": 0.02},
+      {"token": "mismo", "p": 0.01}, {"token": "lado", "p": 0.007}, {"token": "cerro", "p": 0.004}, {"token": "mar", "p": 0.003},
+      {"token": "oeste", "p": 0.002}, {"token": "norte", "p": 0.001}]}
+  ],
+  "demo": {
+    "inicio": "Había una vez un",
+    "pasos": [
+      {"elegido": " rey", "top": [{"token": " rey", "p": 0.14}, {"token": " niño", "p": 0.12}, {"token": " hombre", "p": 0.09}, {"token": " pequeño", "p": 0.08}, {"token": " joven", "p": 0.06}]},
+      {"elegido": " que", "top": [{"token": " que", "p": 0.52}, {"token": " muy", "p": 0.11}, {"token": " llamado", "p": 0.09}, {"token": ",", "p": 0.06}, {"token": " sabio", "p": 0.04}]},
+      {"elegido": " viv", "top": [{"token": " viv", "p": 0.48}, {"token": " ten", "p": 0.22}, {"token": " quer", "p": 0.07}, {"token": " no", "p": 0.05}, {"token": " gobern", "p": 0.04}]},
+      {"elegido": "ía", "top": [{"token": "ía", "p": 0.98}, {"token": "ió", "p": 0.01}, {"token": "e", "p": 0.003}, {"token": "ian", "p": 0.002}, {"token": "ir", "p": 0.001}]},
+      {"elegido": " en", "top": [{"token": " en", "p": 0.81}, {"token": " solo", "p": 0.05}, {"token": " feliz", "p": 0.04}, {"token": " muy", "p": 0.03}, {"token": " con", "p": 0.03}]},
+      {"elegido": " un", "top": [{"token": " un", "p": 0.72}, {"token": " el", "p": 0.11}, {"token": " lo", "p": 0.07}, {"token": " una", "p": 0.05}, {"token": " su", "p": 0.02}]},
+      {"elegido": " castillo", "top": [{"token": " castillo", "p": 0.46}, {"token": " reino", "p": 0.21}, {"token": " pal", "p": 0.12}, {"token": " gran", "p": 0.06}, {"token": " lejano", "p": 0.04}]},
+      {"elegido": " muy", "top": [{"token": " muy", "p": 0.23}, {"token": ".", "p": 0.22}, {"token": " en", "p": 0.15}, {"token": " de", "p": 0.12}, {"token": ",", "p": 0.09}]}
+    ]
+  }
+}
